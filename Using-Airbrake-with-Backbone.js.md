@@ -1,3 +1,5 @@
+Alpha backbone.js support.
+
     ErrorHandlingModel = Backbone.Model.extend({
     
         initialize: function(attributes, options) {
