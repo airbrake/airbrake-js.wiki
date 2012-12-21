@@ -1,5 +1,4 @@
-
-@@@
+`
 ErrorHandlingModel = Backbone.Model.extend({
 
     initialize: function(attributes, options) {
@@ -18,4 +17,4 @@ ErrorHandlingModel = Backbone.Model.extend({
 
 OtherModel = ErrorHandlingModel.extend({
 });
-@@@
+`
