@@ -8,7 +8,7 @@
     
         defaultErrorHandler: function(model, error) {
             if (error.status == 401 || error.status == 403) {
-                // trigger event or route to login here.
+                Airbrake.captureException (new Error( error ));
             }
         }
     
