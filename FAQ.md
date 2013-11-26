@@ -1,4 +1,4 @@
-## How can I do to have the referrer of a js error?
+### How can I do to have the referrer of a js error?
 
 The newest version of the notifier just added automatic inclusion of `document.location` to the error context under the `url` field. 
 
