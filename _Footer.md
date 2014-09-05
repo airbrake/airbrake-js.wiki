@@ -1,0 +1,1 @@
+[Signup for a free Airbrake account. ](http://airbrake.io/account/new/free?utm_source=github&utm_medium=footer&utm_campaign=airbrake-js)
