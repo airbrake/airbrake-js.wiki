@@ -7,10 +7,10 @@ Ember.onerror = function(err) { // any ember error
 };
 Ember.RSVP.configure('onerror',function(err){ // any promise error
     Airbrake.push(err);
-    console.error(e.message);
-    console.error(e.stack);
+    console.error(err.message);
+    console.error(err.stack);
     //any other generic promise error handling
-};
+});
 window.onerror = function(err){ // window general errors.
     Airbrake.push(err);
     //generic error handling that might not be Airbrake related.
