@@ -13,7 +13,7 @@ Ember.RSVP.configure('onerror',function(err){ // any promise error
 });
 window.onerror = function(err){ // window general errors.
     Airbrake.push(err);
-    //generic error handling that might not be Airbrake related.
+    //generic error handling that might not be Ember related.
 };
 ```
 
