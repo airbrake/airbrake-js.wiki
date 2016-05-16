@@ -1,6 +1,6 @@
 Assuming you've included Airbrake-js you can hook on Ember's onerror handler and push errors.
 
-```
+```javascript
 Ember.onerror = function(err) { // any ember error
     Airbrake.push(err);
     //any other error handling
