@@ -11,9 +11,5 @@ Ember.RSVP.configure('onerror',function(err){ // any promise error
     console.error(err.stack);
     //any other generic promise error handling
 });
-window.onerror = function(err){ // window general errors.
-    Airbrake.push(err);
-    //generic error handling that might not be Ember related.
-};
 ```
 
